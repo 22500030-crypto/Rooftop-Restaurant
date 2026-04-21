@@ -1,0 +1,310 @@
+*{margin: 0;
+box-sizing: border-box;}
+
+body { font-family: "Roboto", sans-serif;}
+
+.nav { display: inline-block;
+width: 4.5%;
+}
+
+.nav:hover{
+a{ color: #A6926D;}
+}
+header>ul { list-style: none;
+padding: 0;
+text-align: center;}
+
+header{ padding: 10px 0;}
+
+.nav-logo {width: 20%;
+    vertical-align: middle;
+}
+
+.nav-logo img { width: 66.81px;
+height: 79.38px}
+
+.nav-link{ font-size: 13px;
+    color: black;
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-weight: 500;
+}
+
+#sec01 {height: 70vh;
+background-image: url(header-bg.png);
+background-size:150dvh, 150dvw; 
+background-repeat: no-repeat;
+background-position: center;
+position: relative;}
+#roof { position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%,-50%);}
+
+.titulo{ color: white;
+font-size: 72px;
+letter-spacing: 10.8px;
+font-weight: 500;
+font-family: "Playfair Display", serif;
+}
+.subtitulo{ color:white;
+text-align: center;
+font-family:"Playfair Display", sans-serif; 
+}
+
+#sec02{
+position: relative;
+text-align: center;
+}
+.titulo-daily{
+font-size: 52px;
+letter-spacing: 10.8px;
+font-weight: 500;
+font-family: "Playfair Display", serif;
+}
+.DailyFood{
+position: absolute;
+right: 1000px;
+top: 200px;
+text-align: left;
+line-height: 1.6;
+}
+.botão_menu{
+height: 30%;
+width: 45%;
+background-color: #A6926D;
+border: #A6926D;
+padding: 20px;
+p{color: white; }
+letter-spacing: 2px;
+}
+.botão_menu:hover{
+background-color: white;
+border-style:solid;
+border-color: #A6926D;
+p{color: #A6926D; }
+}
+.appetizer{
+position: absolute;
+font-family: "Playfair Display", serif, italic;
+left: 1000px;
+bottom: 0%;
+top: 0%;
+background-color: #F2EEEB;
+min-height: max-content;
+min-width: max-content;
+padding-left: 100px;
+padding-right: 100px;
+padding-bottom: 100px;
+font-weight: 500;
+font-size: larger;
+}
+.sushi{
+position: absolute;
+top: 1700px;
+left: 450px;
+
+}
+.massa{
+position: absolute;
+top: 2100px;
+right: 400px;
+}
+.biscoito{
+position: absolute;
+left: 550px;
+top: 2550px;
+}
+.peixe{
+position: absolute;
+right: 300px;
+top: 2690px;
+}
+.titulo-table{
+font-size: 52px;
+letter-spacing: 10.8px;
+font-weight: 500;
+font-family: "Playfair Display", serif;
+}
+#sec03{
+position: absolute;
+right: 250px;
+top: 3400px;
+}
+.chef{
+position: absolute;
+right: 400px;
+top: 4030px;
+}
+.titulo-chef{
+font-size: 52px;
+letter-spacing: 10.8px;
+font-weight: 500;
+font-family: "Playfair Display", serif;
+line-height: 1.2;
+}  
+.chefs-quotes{
+position: absolute;
+top: 4250px;
+left: 350px;
+line-height: 30px;
+word-spacing: px;
+}
+.assinatura{
+position: absolute;
+top: 4600px;
+left: 350px;
+}
+.carne.txt{
+    font-size: large;
+    }
+.sec05{
+position: absolute;
+top: 5200px;
+left: 850px; 
+background-color: whitesmoke;
+text-align: center;
+font-family: "Playfair Display", serif;
+display: inline-block;
+padding: 50px;
+}
+.carne{
+position: absolute;
+top: 5000px;
+left: 500px;
+    }
+form{
+background-color: #F2EEEB;
+padding: 150px;
+padding-bottom: 200px;
+padding-top: 200px;
+position: relative;
+right: 650px;
+
+}
+form>button{
+background-color: black;
+padding: 10px;
+display: inline-block;
+position: absolute;
+left: 300px;
+}
+#sec03>div{
+position:absolute;
+bottom: 50px;
+left: 100px;
+}
+footer{
+position: absolute;
+top: 6000px;
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.subtitulo_menu{
+color: white;
+text-decoration: none;
+word-spacing: 100px;
+}
+.chef-menu{
+position: absolute;
+right: 900px;
+top: 1800px;
+}
+.chefs-quotes-menu{
+position: absolute;
+top: 2000px;
+left: 1150px;
+line-height: 30px;
+}
+.assinatura-menu{
+position: absolute;
+top: 2300px;
+left: 1150px;
+}
+.carne-menu{
+position: absolute;
+top: 2700px;
+left: 500px;
+    }
+.sec05-menu{
+position: absolute;
+top: 2900px;
+left: 850px; 
+background-color: whitesmoke;
+text-align: center;
+font-family: "Playfair Display", serif;
+display: inline-block;
+padding: 50px;
+}
+.DailyFood-about{
+position: absolute;
+right: 500px;
+top: 900px;
+text-align: left;
+line-height: 1.6;
+}
+.about-img{
+position: absolute;
+top: 750px;
+right: 1000px;
+}
+.carne-about{
+position: absolute;
+top: 1700px;
+left: 400px;
+    }
+.sec05-about{
+position: absolute;
+top: 1900px;
+left: 750px; 
+background-color: whitesmoke;
+text-align: center;
+font-family: "Playfair Display", serif;
+display: inline-block;
+padding: 50px;
+}
+.chef-about{
+position: absolute;
+right: 400px;
+top: 2400px;
+}
+.chefs-quotes-about{
+position: absolute;
+top: 2700px;
+left: 400px;
+line-height: 30px;
+}
+.assinatura-about{
+position: absolute;
+top: 3000px;
+left: 400px;
+}
+.sushi-gallery{
+position: absolute;
+top: 900px;
+left: 450px;
+
+}
+.massa-gallery{
+position: absolute;
+top: 1200px;
+right: 400px;
+}
+.biscoito-gallery{
+position: absolute;
+left: 550px;
+top: 1730px;
+}
+.peixe-gallery{
+position: absolute;
+right: 300px;
+top: 1800px;
+}
+#sec06{
+position: absolute;
+top: 5500px;
+right: 300px;
+}
